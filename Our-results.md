@@ -1,18 +1,19 @@
-|   case               |moves |
-| :---             |:---:|
-|  case 0         |   | 
-|  case 1           |   | 
-|  case 2           |   | 
-|  case 3           |   | 
-|  case 4           |   | 
-|  case 5           |   | 
-|  case 6           |   | 
-|  case 7           |   | 
-|  case 8           |   | 
-|  case 9           |   | 
-|  case 10           |   | 
-|  case 11           |   | 
-|  case 12           |   | 
-|  case 13           |   | 
-|  case 14           |   | 
-|  case 15           |   | 
+|   case               |moves |  grade|
+| :---             |:---:| :---:|
+|  case 0         |  339 | 147  | 
+|  case 1           | 595  | 585   |
+|  case 2           | 345  |  275  |
+|  case 3           | 812  | 588  | 
+|  case 4           | 310  |  224  |
+|  case 5           | 565  |  553  |
+|  case 6           |  297 |  79 | 
+|  case 7           |  552 | 369   |
+|  case 8           |  297 | 73   |
+|  case 9           | 529  |  452 | 
+|  case 10           | 294  | 169  | 
+|  case 11           |  586 |  1622 | 
+|  case 12           |  232 | 40  | 
+|  case 13           | 532  |  310 | 
+|  case 14           |  276 |  188 | 
+|  case 15           | 482  |  230 | 
+
