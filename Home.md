@@ -1,1 +1,3 @@
-Welcome to the Pokemon_Game wiki!
+Welcome to our Pokemon-Game! <br> 
+Hodaya Turgeman <br>
+Sivan Cohen <br>
